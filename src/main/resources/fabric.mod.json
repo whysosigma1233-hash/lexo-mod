@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "lexoclient",
+  "version": "${version}",
+  "name": "LEXO Client",
+  "description": "HUD, Keystrokes, Minispiele (Tetris, Pong), Farbsaettigung, Zoom, Fullbright.",
+  "environment": "client",
+  "entrypoints": { "client": ["gg.lexo.LexoClient"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.4", "fabric-api": "*" }
+}
